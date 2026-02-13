@@ -30,7 +30,7 @@ This analysis helps businesses:
 ## Visualizations
 
 ### Monthly Sales Trend
-![Monthly Sales](images/monthly_sales.png)
+![Monthly Sales](monthly_sales.png)
 
 ### Profit by Category
-![Profit by Category](images/category_profit.png)
+![Profit by Category](category_profit.png)
